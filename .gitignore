@@ -1,0 +1,10 @@
+*.apk
+*.jks
+*.keystore
+*.p12
+unpacked/
+signed_out*/
+tools/
+crops/
+.DS_Store
+__pycache__/
