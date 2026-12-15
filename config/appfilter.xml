@@ -3467,4 +3467,66 @@
     <item component="ComponentInfo{com.bytedance.coze/com.bytedance.coze.MainActivity}" drawable="yawei_dark_coze" />
     <item component="ComponentInfo{com.coze.cn/com.coze.cn.MainActivity}" drawable="yawei_dark_coze" />
     <item component="ComponentInfo{com.larus.coze/com.larus.coze.MainActivity}" drawable="yawei_dark_coze" />
+
+    <!-- === 雅薇暗色 v3.1 ADB实机全量精确对齐 === -->
+    <item component="ComponentInfo{com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity}" drawable="iconf4359e69" />
+    <item component="ComponentInfo{ai.mirasim.app/ai.mirofish.mirasim.MainActivity}" drawable="yawei_dark_mira" />
+    <item component="ComponentInfo{cn.com.chsi.chsiapp/cn.com.chsi.chsiapp.base.GuideActivity}" drawable="icon64539b43" />
+    <item component="ComponentInfo{cn.gov.bjgjj.gjjapp/cn.gov.bjgjj.gjjapp.Activity.WelcomeActivity}" drawable="yawei_dark_bj_gjj" />
+    <item component="ComponentInfo{com.aiyu.kaipanla/com.yzj.kaipanh.splash.SplashActivity}" drawable="yawei_dark_kaipanla" />
+    <item component="ComponentInfo{com.alibaba.aliyun/com.alibaba.aliyun.biz.login.KWelcomeActivity}" drawable="yawei_dark_aliyun" />
+    <item component="ComponentInfo{com.antfortune.wealth/com.alipay.mobile.quinox.LauncherActivity.alias.LauncherNewYear}" drawable="iconde98bf0e" />
+    <item component="ComponentInfo{com.apple.android.music/com.apple.android.music.common.MainActivity}" drawable="icona1900d68" />
+    <item component="ComponentInfo{com.bochk.bocpay/com.bochk.bocpay.default}" drawable="yawei_dark_boc_pay" />
+    <item component="ComponentInfo{com.bytedance.writer_assistant_flutter/com.bd.mpaas.example.MainActivity}" drawable="yawei_dark_fanqie_writer" />
+    <item component="ComponentInfo{com.byyoung.setting/com.byyoung.setting.Welcome}" drawable="yawei_dark_aiwanji" />
+    <item component="ComponentInfo{com.clover.idaily/com.clover.idaily.ui.activity.MainActivity}" drawable="yawei_dark_idaily" />
+    <item component="ComponentInfo{com.crgt.ilife/com.crgt.ilife.plugin.sessionmanager.fg.main.NewSplashActivity}" drawable="yawei_dark_gtjx" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.BackgroundedLauncher}" drawable="icone9aa7142" />
+    <item component="ComponentInfo{com.dzhong.fhjc/com.dz.business.splash.ui.SplashActivity}" drawable="yawei_dark_fanhua_theater" />
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.main.AuraMainActivity}" drawable="yawei_dark_muse" />
+    <item component="ComponentInfo{com.geely.consumer/com.geely.consumer.main.ui.activity.SplashActivity}" drawable="yawei_dark_geely" />
+    <item component="ComponentInfo{com.guosen.android/com.guosen.app.goldsun.ui.UserLoginFlashAct}" drawable="yawei_dark_guosen" />
+    <item component="ComponentInfo{com.hanweb.android.hebeijishiban.activity/com.ccb.fintech.app.productions.hbga.ui.starter.StartPageActivity}" drawable="yawei_dark_jishiban_old" />
+    <item component="ComponentInfo{com.hexin.android.futures/com.hexin.plat.android.AndroidLogoActivity}" drawable="yawei_dark_ths_futures" />
+    <item component="ComponentInfo{com.huaxiaozhu.rider/com.huaxiaozhu.sdk.app.launch.splash.SplashActivity}" drawable="icon2e5e415d" />
+    <item component="ComponentInfo{com.huluxia.gametools/com.huluxia.gametools.ui.ToolSplashActivity}" drawable="yawei_dark_huluxia" />
+    <item component="ComponentInfo{com.jingyao.easybike/com.hellobike.atlas.business.portal.MainActivityDefaultIcon}" drawable="icon3a8f546a" />
+    <item component="ComponentInfo{com.lanjinger.choiassociatedpress/com.lanjinger.choiassociatedpress.main.LaunchActivity}" drawable="yawei_dark_cls" />
+    <item component="ComponentInfo{com.nathannanzi.binibini/com.example.piliplus.BiniBiniLauncherActivity}" drawable="yawei_dark_binibini" />
+    <item component="ComponentInfo{com.petsnowy/com.tuya.appsdk.sample.user.main.UserFuncActivity}" drawable="yawei_dark_petsnowy" />
+    <item component="ComponentInfo{com.shenzhen.vanke.vankeyi/com.shenzhen.vanke.vankeyi.module.guide.PermissionSplashActivity}" drawable="yawei_dark_boyu" />
+    <item component="ComponentInfo{com.ss.android.homed/com.ss.android.homed.SplashActivity}" drawable="yawei_dark_zhuxiaobang" />
+    <item component="ComponentInfo{com.szjiyun.jsbapp.android/com.hanweb.jmportal.business.channel.ui.ChannelMainActivity}" drawable="yawei_dark_jishiban_new" />
+    <item component="ComponentInfo{com.tencent.ima/com.tencent.ima.LauncherActivity}" drawable="iconb5a50c8f" />
+    <item component="ComponentInfo{com.tencent.karaoke/com.tencent.karaoke.alias.default}" drawable="iconcad84801" />
+    <item component="ComponentInfo{com.twitter.android/com.x.android.main.MainActivity}" drawable="icon705c3c10" />
+    <item component="ComponentInfo{com.wiwj.xiangyucustomer/com.wiwj.xiangyucustomer.activity.SplashActivity}" drawable="yawei_dark_xiangyu" />
+    <item component="ComponentInfo{com.yuanli.mvpcounter/com.yuanli.mvpcounter.mvp.ui.activity.StartPageActivity}" drawable="yawei_dark_std_scoreboard" />
+    <item component="ComponentInfo{hk.com.hsbc.hsbchkmobilebanking/com.hsbc.mobilebanking.ui.PlatformHubDashboardActivity}" drawable="yawei_dark_hsbc_cn" />
+    <item component="ComponentInfo{jp.co.sony.ips.portalapp/jp.co.sony.ips.portalapp.welcome.WelcomeActivity}" drawable="yawei_dark_creators_app" />
+    <item component="ComponentInfo{tech.pingx.watchface/io.dcloud.PandoraEntry}" drawable="yawei_dark_watchface_tool" />
+    <item component="ComponentInfo{com.rosan.accounts/com.rosan.accounts.ui.activity.MainActivity}" drawable="yawei_dark_accounts" />
+    <item component="ComponentInfo{org.bal6tro.android/org.love2d.android.GameActivity}" drawable="yawei_dark_balatro" />
+    <item component="ComponentInfo{com.bdv.volleyboard.tablet/com.bdv.volleyboard.tablet.MainActivity}" drawable="yawei_dark_bdv_volleyball" />
+    <item component="ComponentInfo{io.github.sodarx.biliplay/io.github.sodarx.biliplay.MainActivity}" drawable="yawei_dark_bili_play" />
+    <item component="ComponentInfo{io.github.vvb2060.ims.mod/io.github.vvb2060.ims.ui.MainActivity}" drawable="yawei_dark_carrier_ims" />
+    <item component="ComponentInfo{com.vip.cos/com.cos.cosav.MainActivity}" drawable="yawei_dark_cosav" />
+    <item component="ComponentInfo{com.larus.doubaom/com.larus.home.impl.alias.AliasActivity1}" drawable="yawei_dark_coze" />
+    <item component="ComponentInfo{com.airstarbank.mobilebanking/cn.futu.trader.launch.activity.LaunchActivity}" drawable="yawei_dark_daxiang_bank" />
+    <item component="ComponentInfo{com.along.dockwalls/com.along.dockwalls.activity.MainActivity}" drawable="yawei_dark_dock_wallpaper" />
+    <item component="ComponentInfo{app.dsh.android/app.dsh.android.MainActivity}" drawable="yawei_dark_dshan" />
+    <item component="ComponentInfo{com.betasmart.yangji/io.dcloud.PandoraEntry}" drawable="yawei_dark_fund_estimator" />
+    <item component="ComponentInfo{com.ligo.avf112014a/com.ligo.znhldvr.SplashActivity}" drawable="yawei_dark_geely_drive" />
+    <item component="ComponentInfo{com.tornadov.scoreboard/com.tornadov.scoreboard.ui.SplashActivity}" drawable="yawei_dark_std_scoreboard" />
+    <item component="ComponentInfo{com.usmart.sg.stock/com.usmart.stock.enter.LauncherActivity}" drawable="yawei_dark_usmart_sg" />
+    <item component="ComponentInfo{com.usmart.stock/com.usmart.stock.enter.LauncherActivity}" drawable="yawei_dark_usmart_sg" />
+    <item component="ComponentInfo{com.example.app/com.example.app.MainActivity}" drawable="yawei_dark_jmcomic3" />
+    <item component="ComponentInfo{cn.ommiao.iconpack.ios26/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios26_std" />
+    <item component="ComponentInfo{cn.ommiao.iconpacktemplatfcqb/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios_hd" />
+    <item component="ComponentInfo{com.ios.iconpack/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios_hd" />
+    <item component="ComponentInfo{LAZY.APK/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios27_preview" />
+    <item component="ComponentInfo{com.happyrich.os/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios27_preview" />
+    <item component="ComponentInfo{com.shuonan.yawei27dark/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios27_preview" />
+    <item component="ComponentInfo{com.realsee.dimensionplus/com.realsee.dimensionplus.activity.SplashActivity}" drawable="yawei_dark_beike_rent" />
 </resources>
