@@ -2,6 +2,7 @@
 *.jks
 *.keystore
 *.p12
+work/
 unpacked/
 signed_out*/
 tools/

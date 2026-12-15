@@ -2,7 +2,7 @@ import os, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-WORKDIR = "/Users/mimi/Documents/OPPO 互联/yawei_icon_work"
+WORKDIR = os.environ.get("YAWEI_ICON_WORKDIR", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "work"))
 OUT_DIR = os.path.join(WORKDIR, "final_icons")
 CROP_DIR = os.path.join(WORKDIR, "crops")
 REF_DIR = os.path.join(WORKDIR, "ref_icons")

@@ -1,6 +1,6 @@
 import os, shutil, xml.etree.ElementTree as ET
 
-WORKDIR = "/Users/mimi/Documents/OPPO 互联/yawei_icon_work"
+WORKDIR = os.environ.get("YAWEI_ICON_WORKDIR", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "work"))
 UNPACKED = os.path.join(WORKDIR, "unpacked")
 FINAL_ICONS = os.path.join(WORKDIR, "final_icons")
 DRAWABLE_DIR = os.path.join(UNPACKED, "res", "drawable-nodpi")
