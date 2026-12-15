@@ -1,8 +1,14 @@
 # 雅薇 iOS27 暗色版 · 个人定制补全图标包 (`com.shuonan.yawei27dark`)
 
-基于「雅薇(ios27暗色版)」统一 1024×1024 Liquid Glass 深黑液态玻璃视觉体系，补全 31 款常用与自研 Android App 暗色图标，采用独立包名、0 权限与个人正式 Release 签名打包，支持 OPPO / ColorOS 桌面直接安装共存使用。
+基于「雅薇(ios27暗色版)」统一 1024×1024 Liquid Glass 深黑液态玻璃视觉体系，累计补全 **85 款**常用与自研 Android App 暗色图标，采用独立包名、0 权限与签名打包，支持 OPPO / ColorOS 桌面直接安装共存使用。
 
 ## 效果总览
+
+### v3.0.0 新增 / 替换 54 款暗色图标总览（A–K 段全量补齐）
+
+![v3 新增 54 款补全图标总览](preview/icons_preview_grid_v3.png)
+
+### v2.0.0 首批 31 款补全图标总览
 
 ![v2 全量 31 款补全图标总览](preview/icons_preview_grid_v2.png)
 
@@ -10,7 +16,16 @@
 
 ![精修 8 款大图特写](preview/refined_8_closeup.png)
 
-## 主要改动（v2.0.0）
+## 版本更新记录
+
+### v3.0.0（2026-12-15）
+- **新增 / 替换 54 款 1024×1024 深黑液态玻璃图标（覆盖应用抽屉 A–K 段全部未适配应用）**：
+  - **原地替换原包浅色/灰底旧图（2 款）**：Keep、九号出行
+  - **新增暗色液态玻璃图标（52 款）**：Accounts、Alibaba.com、AliExpress、AppShare、APKPure、Arts & Culture、Authenticator、阿里云、爱玩机工具箱、BDV 排球记分、Bili Play、BoC Pay+、BOCHK 中银香港、Business Suite、北京公积金、标准计分器、表盘自定义工具、cosav、Carrier IMS、Clash、Creators' App、查找中心、Dhizuku、Dock 壁纸、DSHAN、大象银行、FlClash、F-Droid、番茄 ToDo、番茄作家助手、繁花剧场、GKD、Grok Bot、国铁吉讯、黑阈、葫芦侠、欢太工具箱、汇丰银行、iOS27·尝鲜、IBKR Mobile、Imaging Edge、IOS 高清、IOS26-标准版、JMComic3、吉利行车助手、极简记物、冀时办(政务)、冀时办(生活)、节拍器 Cat、净值估算助手、开盘啦、扣子
+- **映射修复**：为 v2 中未命中的 `贝壳租房`、`国信金太阳` 增补多组包名与启动 Activity（本次共新增 156 条 `ComponentInfo` 映射）。
+- **视觉质检**：引入圆角安全遮罩与连通域滤波彻底清除四角噪点，并对 20 款重点图标完成矢量重绘与两轮视觉验收。
+
+### v2.0.0
 - **新增 / 替换 31 款 1024×1024 暗色液态玻璃图标**（已移除本身即为黑底的 Grok Bot）：
   - **原地替换原包未暗色化旧图（4 款）**：Shizuku、AlipayHK、哔哩哔哩漫画、第五人格（含网易官服映射）
   - **自研 App（3 款，源码 Manifest 精准核对）**：芝麻养基（满画幅暗色重绘）、弥乐 MeloX、BiniBini (PiliPlus)
