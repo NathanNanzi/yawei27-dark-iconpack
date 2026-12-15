@@ -3529,4 +3529,10 @@
     <item component="ComponentInfo{com.happyrich.os/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios27_preview" />
     <item component="ComponentInfo{com.shuonan.yawei27dark/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="yawei_dark_ios27_preview" />
     <item component="ComponentInfo{com.realsee.dimensionplus/com.realsee.dimensionplus.activity.SplashActivity}" drawable="yawei_dark_beike_rent" />
+
+    <!-- === 雅薇暗色 v3.1.1 DeepMusic 适配 === -->
+    <item component="ComponentInfo{com.deepmusic.android/com.lladlam.melox.MainActivity}" drawable="icona1900d68" />
+    <item component="ComponentInfo{com.deepmusic.android.dev/com.lladlam.melox.MainActivity}" drawable="icona1900d68" />
+    <item component="ComponentInfo{com.deepmusic.android/com.deepmusic.android.MainActivity}" drawable="icona1900d68" />
+    <item component="ComponentInfo{com.deepmusic.android.dev/com.deepmusic.android.MainActivity}" drawable="icona1900d68" />
 </resources>

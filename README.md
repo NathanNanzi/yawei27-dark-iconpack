@@ -18,6 +18,9 @@
 
 ## 版本更新记录
 
+### v3.1.1（2026-12-15）
+- **新增 DeepMusic 图标适配**：直接匹配源码 Manifest 精确组件（`com.deepmusic.android` / `com.deepmusic.android.dev` → `com.lladlam.melox.MainActivity`），复用 Apple Music 暗色液态玻璃图标（`icona1900d68`）。
+
 ### v3.1.0（2026-12-15）
 - **实机 ADB 全量精确对齐（+60 条真实 `ComponentInfo`）**：
   - 自动修复 **37 款** 同包名但启动 Activity 变更导致未自动替换的应用（涵盖国信金太阳、开盘啦、阿里云、BoC Pay+、番茄作家助手、爱玩机工具箱、国铁吉讯、繁花剧场、Mira、BiniBini、糯雪宠物、泊寓、财联社、吉利汽车、同花顺期货通、iDaily、Muse、葫芦侠、冀时办、汇丰银行、Creators' App、表盘自定义工具、住小帮、相寓，以及原包内 Apple Music、蚂蚁财富、多邻国、哈啰、花小猪、学信网、全民K歌、X、ima、OPPO 翻译等）。
