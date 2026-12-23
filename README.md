@@ -18,6 +18,13 @@
 
 ## 版本更新记录
 
+### v3.2.0（2026-12-24）
+- **新增 2 款 1024×1024 深黑液态玻璃图标**（累计已补全 87 款）：
+  - **Antigravity** (`com.google.android.apps.antigravity`)：深黑液态玻璃底板 + 多彩发光拱形 A 标志。
+  - **Suflyor** (`com.olerast.suflyor` / `.debug`)：纯矢量重绘深黑液态玻璃底板 + 琥珀金黄逐行渐变提词器图标。
+
+![v3.2.0 新增 Antigravity 与 Suflyor 图标预览](preview/icons_preview_v3_2.png)
+
 ### v3.1.1（2026-12-15）
 - **新增 DeepMusic 图标适配**：直接匹配源码 Manifest 精确组件（`com.deepmusic.android` / `com.deepmusic.android.dev` → `com.lladlam.melox.MainActivity`），复用 Apple Music 暗色液态玻璃图标（`icona1900d68`）。
 

@@ -2876,4 +2876,8 @@
     <item drawable="yawei_dark_fund_estimator" />
     <item drawable="yawei_dark_kaipanla" />
     <item drawable="yawei_dark_coze" />
+
+    <!-- === 雅薇暗色 v3.2.0 Antigravity & Suflyor 适配 === -->
+    <item drawable="yawei_dark_antigravity" />
+    <item drawable="yawei_dark_suflyor" />
 </resources>

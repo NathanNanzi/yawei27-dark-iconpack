@@ -3535,4 +3535,11 @@
     <item component="ComponentInfo{com.deepmusic.android.dev/com.lladlam.melox.MainActivity}" drawable="icona1900d68" />
     <item component="ComponentInfo{com.deepmusic.android/com.deepmusic.android.MainActivity}" drawable="icona1900d68" />
     <item component="ComponentInfo{com.deepmusic.android.dev/com.deepmusic.android.MainActivity}" drawable="icona1900d68" />
+
+    <!-- === 雅薇暗色 v3.2.0 Antigravity & Suflyor 适配 === -->
+    <item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.MainActivity}" drawable="yawei_dark_antigravity" />
+    <item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.LauncherActivity}" drawable="yawei_dark_antigravity" />
+    <item component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.ui.MainActivity}" drawable="yawei_dark_antigravity" />
+    <item component="ComponentInfo{com.olerast.suflyor/com.olerast.suflyor.MainActivity}" drawable="yawei_dark_suflyor" />
+    <item component="ComponentInfo{com.olerast.suflyor.debug/com.olerast.suflyor.MainActivity}" drawable="yawei_dark_suflyor" />
 </resources>
